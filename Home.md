@@ -36,8 +36,14 @@ Its serving as two zones is what I called it. Zone 1 is my Mock Enterprise and Z
 ![Proxmox](https://user-images.githubusercontent.com/130694974/231849426-3ad76365-d516-44ae-801b-fdf06573a254.png)
 
 ## PFsense
-Now my PFsense is acting as an Network-based firewall. Its primary job is to control access from my local network and my homelab network. I dont want those hacking tools getting out. Its mostly a basic configuration. I have port forwarded the GUI for easy access. It's acting as my CA for Self Signing Certs. I asign certs to everything that I can. 
+Now my PFsense is acting as an Network-based firewall. Its primary job is to control access from my local network and my homelab network. I don't want those hacking tools getting out. Its mostly a basic configuration. I have port forwarded the GUI for easy access. It's acting as my CA for Self Signing Certs. I asign certs to everything that I can. 
 
 ## Routing and Switching
 My Router is my DHCP server and is running router-on-the-stick. It has a ACL to only allow traffic from the 10.10.x.x/16 networks. Its been configured to allow PXE booting and has is a NAT router for me.
+
+## Why do I do this.
+I found after getting my first server on my 18 birthday(yes that is what I wanted). I was hooked after that and I found a passion for IT. I uses this homelab for me to learn anything and everything. I find that homelabing is always a way for me to further my education and knowledge of different areas. In a way, I used this homelab to exercise my passion of IT.
+
+## What is Next?
+The only two projects on my list is getting my grafana dashboard working and getting a wifi setup going.
 

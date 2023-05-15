@@ -23,7 +23,7 @@ My hardware I am lucky to have:
   * 128GB kit of ram
 * * * 
 
-##What am I doing with all this?
+## What am I doing with all this?
 The goal originally was to mock a enterprise because I found it interesting and this is what I did. Starting off. My first Server I bought that started it all. My Dell r720 is running a few applications. Its primary focus is running my game servers for my friends and I. It latter turned into a 4 TB NAS using RAID-z2 in TrueNAS Scale. I use it for my backups of my Game Server along as an ISO Library and General File Storage. Its also Running my HeimDall and Grafan+InfluxDB. 
 
 My HeimDall:

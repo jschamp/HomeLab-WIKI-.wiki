@@ -8,12 +8,12 @@ Topology as of April 2023
 ## Server Hardware
 My hardware I am lucky to have:
 
-##Networking Equipment
+## Networking Equipment
 * Cisco 2951
 * HP 2900-48G
 * Pfsense firewall running on a HP ProLiant DL360P G8
 
-##My Proxmox Cluster
+## My Proxmox Cluster
 * Custom Server running Proxmox with the follow specs
   * SUPERMICRO MBD-X10DAL-I-O
   * E5-2697v4 x 2 (36 cores)
@@ -45,5 +45,5 @@ My Router is my DHCP server and is running router-on-the-stick. It has a ACL to 
 I found after getting my first server on my 18 birthday(yes that is what I wanted). I was hooked after that and I found a passion for IT. I uses this homelab for me to learn anything and everything. I find that homelabing is always a way for me to further my education and knowledge of different areas. In a way, I used this homelab to exercise my passion of IT.
 
 ## What is Next?
-The only two projects on my list is getting my grafana dashboard working and getting a wifi setup going. I would like to setup the VPN on my pfsense firewall but I am yet to have a reason to need it. 
+The next fewprojects on my list is getting my grafana dashboard working and getting a wifi setup going. I would like to setup the VPN on my pfsense firewall but I am yet to have a reason to need it. Thinking about getting in clusters with kubernetes. Also attempting to get my Proxmox Backup Server working.
 

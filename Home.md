@@ -1,6 +1,9 @@
 # Welcome to my Homelab. 
 Everything below is a combination of everything I have done and have tried
 
+## But Why Do All This?
+The goal originally was to mock a enterprise because I found it interesting and this is what I did. Starting off, My first Server I bought that started it all was in 2020 at during my 18th birthday senior year of high school. I was debating Drafting and IT. My first server was the single thing that sparked my passion for homelabbing including all the projects I have ever done. This GitHub is suppose to be a way for you to understand a part of me and hopefully you leave understanding my passion for IT and my willingness to learn new things and always willing to experiment. 
+
 Topology as of April 2023
 ![image](https://user-images.githubusercontent.com/130694974/231845735-f4b922a1-bf6f-4a33-9ef2-f5925b50c4ea.png)
 
@@ -23,8 +26,88 @@ My hardware I am lucky to have:
   * 128GB kit of ram
 * * * 
 
-## What am I doing with all this?
-The goal originally was to mock a enterprise because I found it interesting and this is what I did. Starting off. My first Server I bought that started it all. My Dell r720 is running a few applications. Its primary focus is running my game servers for my friends and I. It latter turned into a 4 TB NAS using RAID-z2 in TrueNAS Scale. I use it for my backups of my Game Server along as an ISO Library and General File Storage. Its also Running my HeimDall and Grafan+InfluxDB. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 My HeimDall:
 ![Heimdall](https://user-images.githubusercontent.com/130694974/231847214-f5a09e47-33c4-46ab-bf76-60383b7e0153.png)

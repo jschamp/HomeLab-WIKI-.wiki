@@ -38,6 +38,9 @@ One of the other projects I seeked out to complete was Pi-Hole as my DNS instead
 # Windows
 The first thing I did in Windows in my homelab as I think most would is Active Directory. I wanted to mock an enterprise with what I could. I ran a Domain Name Homelab.Joshua.______ fill in the blank. I have been joining Systems to the Domain as needed. Some of those needed are from my other Windows Projects. The biggest one at the time was getting my first understand about network shares. Simple I know but it was still my first time experimenting. I created my first share to be able to pass applications exes around since I got annoyed at reinstalling them. I used the File Server Function in Windows Server to create my first ever network share and it saved a lot of time. After that little experiment I used windows NFS share ability to attach my own ISO Library since I learned that it was easier then what I thought was the only way to do it of downloading and uploading directly into Proxmox. After working a little with Northeast I decided that I wanted to get my own PXE and system imagining server working and I did. I don't use them as much as I should but got them working and found it valuable time used since I really needed something quicker then what I was doing. I used FOG-Server by the way for linux since I seen on Reddit that it was good. I will throw it in here because it is Windows but I have a running Windows 11 test machine to see the new updates. 
 
+# NAS
+I have a NAS that my Dell r720 is currently serving as. The NAS for me is serving as a location for me to store ISO library. Serves as a backup solution since I thought practise semi correct backup scheme would be nice however I do not have the funds to practise the 4-3-2 strategy but at least have a backup. 
+
 # Security
 I began invested with linux and started dabbling with Kali Linux since I thought it seemed cool. Now I had my fun with it however I still to this day have not completed my goal which was to be a good computer hacker but time with help. I have however done what every other entry hacker does. Hack the box and Vulnhub. Now that mostly is all I have done for Hacking but I still think the experience is valid. 
 
@@ -135,5 +138,5 @@ Now hopefully I have not bored you to death but this really is my way of showing
 
 
 ## What is Next?
-The next few projects on my list is getting my grafana dashboard working and getting a wifi setup going. I would like to setup the VPN on my pfsense firewall but I am yet to have a reason to need it. Thinking about getting in clusters with kubernetes. Also attempting to get my Proxmox Backup Server working.
+At the moment my eyes are set on getting my entire homelab more involved around central management of some kind. I am looking into Docker and Kubernetes actively and debating if Wifi is worth it. I have been looking into networking upgrades like 10g 25g 40g. Server upgrades and building a real NAS.
 

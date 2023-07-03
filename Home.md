@@ -7,10 +7,6 @@ The goal originally was to mock a enterprise because I found it interesting and 
 Topology as of April 2023
 ![image](https://user-images.githubusercontent.com/130694974/231845735-f4b922a1-bf6f-4a33-9ef2-f5925b50c4ea.png)
 
-
-## Server Hardware
-My hardware I am lucky to have:
-
 ## Networking Equipment
 * Cisco 2951
 * HP 2900-48G
@@ -24,7 +20,6 @@ My hardware I am lucky to have:
 * Dell r720 running Promox
   * e5-2667v2
   * 128GB kit of ram
-* * * 
 
 
 

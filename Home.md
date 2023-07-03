@@ -46,8 +46,8 @@ After learning about Kali and its power, I decided to look into some other tools
 # Networking
 
 My first major networking choice I mad was turning my Cisco 1 class where I felt that I could really ably what I was doing and use some of that to benefit my homelab. I bought a Cisco 2951 and already had a HP 2900-48G in my bedroom since I needed a switch and I love overkill. My first thing I did with my Cisco 2951 was simple. Router on The Stick, WAN/NAT, IP Routing both Static and Dynamic, and ACLs. I still wish I could attempted Virtual Router Redundancy Protocol (VRRP) or OSPF but I did not order more then one router. After 1 week in my security class I decided that I wanted to purchases a HP server and convert it into a Pfsense box and I did. I use that thing because the idea of packet filter, Web Blocking/Monitoring, Certificates Authority, Self Signed Certs, and the normal firewall rules it all interested my and really wanted to have the chance to learn firewalls and how they work but having one. I would like to get my Minecraft server onto the DMZ but I do not have the dedicated machine yet to need to isolate that server from the rest of my network.
-
-## Now hopefully I have not bored you to death but this really is my way of showing that IT is something I genuinely enjoy. I hope you also take away that I find anything IT fun and challenging. I do not like leaving stones upturned and I for sure refuse to not understand how something works. I know some of this may be basic but I use it as I find ideas to try and practise. 
+***
+Now hopefully I have not bored you to death but this really is my way of showing that IT is something I genuinely enjoy. I hope you also take away that I find anything IT fun and challenging. I do not like leaving stones upturned and I for sure refuse to not understand how something works. I know some of this may be basic but I use it as I find ideas to try and practise. 
 
 
 
